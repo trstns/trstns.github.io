@@ -1,0 +1,16 @@
+_id: 5914fc00-0457-11f2-a2a0-f153bc326c3f
+name: Junwei
+email: 673af97080564e436d8ae4abca923bf9
+url: 'https://videoenhancer.app'
+message: >-
+  Disabling `EnableFirstLogonAnimation` via `unattend.xml` so the MDT task
+  sequence window stays visible saves a ton of guessing—especially when
+  monitoring remote deployments over KVM/IPMI or capturing SOP walkthrough clips
+  for technicians. When recording those small Win32 MDT progress dialogs for
+  internal docs, capturing locally at `1080p/1440p` (`H.264 CRF 23`) keeps
+  sub-14px step names readable instead of smearing in 720p stream captures.
+  (Disclosure: I work on VideoEnhancer — we benchmarked [screen-recording UI
+  font
+  legibility](https://videoenhancer.app/blog/fix-blurry-zoom-screen-recording-video)
+  across small dialog text).
+date: '2026-12-30T13:46:01.648Z'
